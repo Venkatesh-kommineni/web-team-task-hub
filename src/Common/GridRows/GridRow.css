@@ -1,0 +1,11 @@
+
+.gr-td {
+  padding: 11px 16px;
+  border-bottom: 1px solid gray;
+  font-size: 13px;
+  color: black;
+  vertical-align: middle;
+  line-height: 1.5;
+  position: relative;
+  overflow: visible;
+}

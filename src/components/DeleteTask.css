@@ -1,0 +1,48 @@
+.dt-modal-overlay {
+  position: fixed;
+  top: 250px;
+  left: 550px;
+  display: flex;
+  justify-content: center;
+  z-index: 1;
+  font-family: 
+    sans-serif;
+}
+
+.dt-modal {
+  background-color: white;
+  height: fit-content;
+ 
+}
+
+.dt-modal-header {
+  padding: 16px 24px;
+  border-bottom: 1px solid gray;
+}
+
+.dt-modal-title {
+  font-size: 18px;
+}
+
+.dt-modal-body {
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.dt-confirm-text {
+  margin: 16px 0 12px 0;
+  font-size: 14px;
+  color:gray;
+}
+
+.dt-btn-cancel {
+  background-color: white;
+  color: blue;
+  border: 1px solid gray ;
+}
+
+.dt-btn-delete {
+  background-color: gray;
+  color: white;
+  border: 1px solid gray;
+}

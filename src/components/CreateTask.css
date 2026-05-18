@@ -1,0 +1,49 @@
+.ct-modal-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.ct-modal {
+  width: 500px;
+  padding: 20px;
+  background: white;
+}
+
+.ct-modal-title {
+  margin: 0 0 18px;
+  font-size: 22px;
+  color:black;
+}
+
+.ct-input,
+.ct-textarea,
+.ct-select {
+  width: 93%;
+  border: 1px solid gray;
+  border-radius: 12px;
+  padding: 10px 14px;
+  background: white;
+  color: black;
+}
+
+
+.ct-form-actions {
+  display: flex;
+  gap: 12px;
+  float: right;
+}
+
+.ct-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 12px;
+  background: gray;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+

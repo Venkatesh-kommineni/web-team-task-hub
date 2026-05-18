@@ -1,0 +1,22 @@
+.am-container {
+  position: relative;
+  display: inline;
+}
+
+.am-trigger {
+  border: none;
+  background-color: white;
+  cursor: pointer;
+  
+}
+
+.am-menu {
+  position: absolute;
+  z-index: 1;
+ 
+  
+}
+
+
+
+
